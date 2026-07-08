@@ -610,6 +610,26 @@ const demo = {
   ],
 };
 
+const pageOrder = [
+  'dashboard',
+  'bookings',
+  'fleet',
+  'drivers',
+  'customers',
+  'payments',
+  'automation',
+  'analytics',
+  'settings',
+  'support',
+];
+
+const deepViews = [
+  { id: 'booking-detail', title: 'Booking detail' },
+  { id: 'customer-portal', title: 'Customer portal' },
+  { id: 'tracking', title: 'Fleet tracking' },
+  { id: 'maintenance', title: 'Maintenance' },
+];
+
 const state = {
   view: getViewFromHash(),
   mode: 'live',
@@ -694,26 +714,6 @@ const routeMeta = {
     badge: 'Service control',
   },
 };
-
-const pageOrder = [
-  'dashboard',
-  'bookings',
-  'fleet',
-  'drivers',
-  'customers',
-  'payments',
-  'automation',
-  'analytics',
-  'settings',
-  'support',
-];
-
-const deepViews = [
-  { id: 'booking-detail', title: 'Booking detail' },
-  { id: 'customer-portal', title: 'Customer portal' },
-  { id: 'tracking', title: 'Fleet tracking' },
-  { id: 'maintenance', title: 'Maintenance' },
-];
 
 function getViewFromHash() {
   const raw = window.location.hash.replace('#', '').trim();
